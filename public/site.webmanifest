@@ -1,0 +1,21 @@
+{
+  "name": "CryoFlux — Wholesale Refrigerant Supplier",
+  "short_name": "CryoFlux",
+  "description": "ISO-certified wholesale refrigerant gas supplier for HVAC, industrial refrigeration, and cold chain operators.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#121f3e",
+  "theme_color": "#121f3e",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
